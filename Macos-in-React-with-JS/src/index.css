@@ -724,19 +724,19 @@ body {
   overflow: visible;
 }
 
-.boot-sequence__hello text {
-  fill: transparent;
+.boot-sequence__hello-stroke {
+  fill: none;
   stroke: currentColor;
-  stroke-width: 1.4px;
-  stroke-dasharray: 520;
-  stroke-dashoffset: 520;
-  font: italic 82px/1 "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
-
+  stroke-width: 5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
 }
 
 .boot-sequence--hello {
-  color: #202124;
-  background: #f5f5f7;
+  color: #fff;
+  background: #000;
 }
 
 .boot-sequence--hello .boot-sequence__startup {
@@ -744,8 +744,8 @@ body {
   transition: opacity 180ms ease;
 }
 
-.boot-sequence--hello .boot-sequence__hello text,
-.boot-sequence--exit .boot-sequence__hello text {
+.boot-sequence--hello .boot-sequence__hello-stroke,
+.boot-sequence--exit .boot-sequence__hello-stroke {
   animation: hello-draw 1.35s ease-in-out forwards;
 }
 
@@ -766,7 +766,7 @@ body {
 @keyframes boot-progress-appear { to { opacity: 1; } }
 @keyframes boot-progress-fill { to { transform: scaleX(1); } }
 @keyframes hello-appear { to { opacity: 1; transform: translateY(0); } }
-@keyframes hello-draw { 0% { stroke-dashoffset: 520; } 75% { fill: transparent; } 100% { stroke-dashoffset: 0; fill: currentColor; } }
+@keyframes hello-draw { to { stroke-dashoffset: 0; } }
 @keyframes boot-screen-lift { to { transform: translateY(-100%); visibility: hidden; } }
 
 @media (prefers-reduced-motion: reduce) {
