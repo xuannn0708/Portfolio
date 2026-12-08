@@ -36,13 +36,9 @@ export default function App() {
               <div className="startup-progress"><span /></div>
             </div>
           ) : (
-            <svg className="startup-hello" viewBox="0 0 280 120" role="img" aria-label="hello">
-              <path
-                className="startup-hello-stroke"
-                pathLength="1"
-                d="M15 99 C25 63 32 22 43 18 C54 14 38 71 30 96 C27 105 39 88 47 73 C57 54 73 54 77 68 C81 82 65 96 53 91 C44 87 56 69 68 65 C78 62 84 72 84 83 C85 95 99 92 108 77 C114 67 119 57 126 59 C134 62 123 78 112 80 C102 82 104 92 117 90 C129 88 137 76 145 67 C156 47 161 21 172 15 C183 10 163 68 158 84 C155 94 166 87 174 78 C188 58 194 23 205 17 C216 11 196 70 192 84 C189 94 200 87 209 78 C219 67 229 56 238 61 C248 67 234 81 223 81 C211 81 215 94 229 91 C243 88 250 77 263 65"
-              />
-            </svg>
+            <div className="startup-hello-wrap" role="img" aria-label="hello">
+              <span className="startup-hello-word" aria-hidden="true">hello</span>
+            </div>
           )}
         </section>
       )}

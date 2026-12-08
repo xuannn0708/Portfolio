@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Jaini+Purva&family=Syne:wght@400..800&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500&display=swap");
 @import "tailwindcss";
 
 .startup-intro {
@@ -50,20 +51,21 @@
   animation: startup-load 2.5s ease-in-out forwards;
 }
 
-.startup-hello {
+.startup-hello-wrap {
   width: min(74vw, 390px);
-  overflow: visible;
+  text-align: center;
 }
 
-.startup-hello-stroke {
-  fill: none;
-  stroke: #fff;
-  stroke-width: 5.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  animation: startup-draw 2.15s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+.startup-hello-word {
+  display: inline-block;
+  color: #fff;
+  font-family: "Dancing Script", "Apple Chancery", "Segoe Script", cursive;
+  font-size: clamp(112px, 16vw, 184px);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 1;
+  clip-path: inset(-0.12em 100% -0.12em 0);
+  animation: startup-write-on 2.3s cubic-bezier(0.45, 0, 0.25, 1) forwards;
 }
 
 @keyframes startup-load {
@@ -72,14 +74,14 @@
   100% { transform: scaleX(1); }
 }
 
-@keyframes startup-draw {
-  to { stroke-dashoffset: 0; }
+@keyframes startup-write-on {
+  to { clip-path: inset(-0.12em 0 -0.12em 0); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .startup-intro { transition-duration: 1ms; }
   .startup-progress span,
-  .startup-hello-stroke { animation-duration: 1ms; }
+  .startup-hello-word { animation-duration: 1ms; }
 }
 
 /* Ensure all messages app child controls inherit Apple/Inter fonts */
