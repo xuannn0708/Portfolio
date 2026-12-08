@@ -1,24 +1,6 @@
 import { useState } from "react";
 import { ArrowUpRight, BrainCircuit, Code2, Cloud, Music2, Server } from "lucide-react";
 
-const sectionMeta = {
-  Experience: {
-    eyebrow: "CAREER OVERVIEW",
-    title: "Professional Timeline",
-    subtitle: "Production footprint & systems deployments",
-  },
-  Skills: {
-    eyebrow: "SYSTEM CORE NODES",
-    title: "Technical Stack",
-    subtitle: "Operational environment registry catalog",
-  },
-  Projects: {
-    eyebrow: "SELECTED WORK",
-    title: "Projects",
-    subtitle: "A few things built for the web",
-  },
-};
-
 function WindowMeta({ label }) {
   return (
     <div className="flex items-center justify-between border-b border-black/[0.06] px-4 py-2 text-[10px] text-zinc-500">
@@ -30,7 +12,7 @@ function WindowMeta({ label }) {
 
 function ExperiencePanel() {
   return (
-    <div className="h-full overflow-y-auto bg-[#f3f3f6] text-zinc-900">
+    <div className="relative h-full overflow-y-auto bg-[#f3f3f6] text-zinc-900">
       <WindowMeta label="EXPERIENCE" />
       <div className="p-5 sm:p-6">
         <p className="text-[11px] uppercase tracking-[0.18em] text-zinc-400">Career overview</p>
@@ -57,6 +39,23 @@ function ExperiencePanel() {
             <h3 className="mt-2 font-semibold">Systems &amp; deployment</h3>
             <p className="mt-1 text-sm leading-5 text-zinc-500">Cloud services and integrations that help products run reliably.</p>
           </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function AboutPanel() {
+  return (
+    <div className="h-full overflow-y-auto bg-[#f3f3f6] text-zinc-900">
+      <WindowMeta label="ABOUT ME" />
+      <div className="p-6 sm:p-8">
+        <p className="text-[11px] uppercase tracking-[0.18em] text-zinc-400">A little introduction</p>
+        <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-[38px]">Hello, I’m Xuan.</h1>
+        <p className="mt-3 max-w-2xl text-sm leading-6 text-zinc-500">Welcome to my portfolio. I enjoy building useful digital experiences and exploring how thoughtful design and technology can work together.</p>
+        <div className="mt-7 grid gap-3 sm:grid-cols-2">
+          <div className="rounded-2xl bg-white p-5 shadow-sm"><p className="text-xs font-semibold uppercase tracking-wider text-blue-600">What I enjoy</p><h2 className="mt-2 font-semibold">Designing and building</h2><p className="mt-2 text-sm leading-6 text-zinc-500">Turning ideas into clear, interactive web experiences.</p></div>
+          <div className="rounded-2xl bg-white p-5 shadow-sm"><p className="text-xs font-semibold uppercase tracking-wider text-emerald-600">Explore</p><h2 className="mt-2 font-semibold">Browse the desktop</h2><p className="mt-2 text-sm leading-6 text-zinc-500">Open Projects, Skills, or Experience from the desktop folders.</p></div>
         </div>
       </div>
     </div>
@@ -109,6 +108,7 @@ const projects = [
 
 function ProjectsPanel() {
   const [filter, setFilter] = useState("All");
+  const [selectedProject, setSelectedProject] = useState(null);
   const filteredProjects = projects.filter((project) => {
     if (filter === "All") return true;
     if (filter === "Featured") return project.category === "Featured";
@@ -122,7 +122,7 @@ function ProjectsPanel() {
         <h1 className="text-2xl font-semibold tracking-tight">Selected Projects</h1>
         <p className="mt-1 text-xs text-zinc-500">A collection of products and experiments</p>
         <div className="mt-4 flex flex-wrap gap-1.5 rounded-2xl bg-white p-3 shadow-sm">
-          {projectFilters.map((item) => <button key={item} onClick={() => setFilter(item)} className={`rounded-full px-3 py-1.5 text-[10px] transition ${filter === item ? "bg-black text-white" : "bg-zinc-100 text-zinc-600 hover:bg-zinc-200"}`}>{item}</button>)}
+          {projectFilters.map((item) => <button key={item} aria-pressed={filter === item} onClick={() => setFilter(item)} className={`rounded-full px-3 py-1.5 text-[10px] transition ${filter === item ? "bg-black text-white" : "bg-zinc-100 text-zinc-600 hover:bg-zinc-200"}`}>{item}</button>)}
         </div>
         <div className="mt-4 grid gap-3">
           {filteredProjects.map(({ title, year, description, icon: Icon, tone, tags }) => (
@@ -132,17 +132,27 @@ function ProjectsPanel() {
                 <div className="flex items-center justify-between"><h2 className="font-semibold">{title}</h2><span className="text-[10px] text-zinc-400">{year}</span></div>
                 <p className="mt-1 text-xs leading-5 text-zinc-500">{description}</p>
                 <div className="mt-3 flex flex-wrap gap-1.5">{tags.map((tag) => <span key={tag} className="rounded-md border border-zinc-200 px-2 py-1 text-[9px] text-zinc-500">{tag}</span>)}</div>
-                <button className="mt-3 flex items-center gap-1 text-[11px] font-medium text-zinc-700">View project <ArrowUpRight size={13} /></button>
+                <button onClick={() => setSelectedProject({ title, year, description, tags })} className="mt-3 flex items-center gap-1 text-[11px] font-medium text-zinc-700 hover:text-blue-600">View project <ArrowUpRight size={13} /></button>
               </div>
             </article>
           ))}
         </div>
       </div>
+      {selectedProject && (
+        <div className="absolute inset-0 z-20 grid place-items-center bg-black/25 p-4" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setSelectedProject(null); }}>
+          <section className="w-full max-w-sm rounded-2xl bg-white p-5 text-zinc-900 shadow-2xl" role="dialog" aria-modal="true" aria-label={`${selectedProject.title} project details`}>
+            <div className="flex items-start justify-between gap-3"><div><p className="text-[10px] uppercase tracking-widest text-zinc-400">Project · {selectedProject.year}</p><h2 className="mt-1 text-xl font-semibold">{selectedProject.title}</h2></div><button type="button" onClick={() => setSelectedProject(null)} className="rounded-full bg-zinc-100 px-2.5 py-1 text-sm" aria-label="Close project details">×</button></div>
+            <p className="mt-3 text-sm leading-6 text-zinc-500">{selectedProject.description}</p>
+            <div className="mt-4 flex flex-wrap gap-2">{selectedProject.tags.map((tag) => <span key={tag} className="rounded-md border border-zinc-200 px-2 py-1 text-[10px] text-zinc-500">{tag}</span>)}</div>
+          </section>
+        </div>
+      )}
     </div>
   );
 }
 
 export default function PortfolioWindow({ section = "Skills" }) {
+  if (section === "About Me") return <AboutPanel />;
   if (section === "Experience") return <ExperiencePanel />;
   if (section === "Projects") return <ProjectsPanel />;
   return <SkillsPanel />;

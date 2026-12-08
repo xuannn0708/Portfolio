@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+  import React, { useEffect, useState } from "react";
 import Dock from "../components/Dock";
 import AppWindow from "../components/AppWindow";
 import { useAppStore } from "../store/Appstore";
@@ -29,6 +29,7 @@ import GlassActivityWidget from "../components/widgets/GlassActivityWidget";
 import GlassStocksWidget from "../components/widgets/GlassStocksWidget";
 import { FiX } from "react-icons/fi";
 import { normalizeWallpaperPath } from "../constants/wallpapers";
+import PortfolioShortcuts from "../components/PortfolioShortcuts";
 
 export default function Desktop({ setStage, isLocked = false }) {
   const windows = useAppStore((s) => s.windows);
@@ -580,6 +581,9 @@ export default function Desktop({ setStage, isLocked = false }) {
               </motion.div>
             );
           })}
+
+          {/* Reference-inspired launch icons and portfolio folders */}
+          {showIcons && <PortfolioShortcuts />}
 
           {/* Desktop Icons */}
           {showIcons && (

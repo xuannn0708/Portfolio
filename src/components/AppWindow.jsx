@@ -34,7 +34,7 @@ export default function AppWindow({ window: win }) {
   const isPhone = win.appId === "Phone";
   const isContacts = win.appId === "Contacts";
   const isReminders = win.appId === "Reminders";
-  const isPortfolioWindow = ["Experience", "Skills", "Projects"].includes(win.appId);
+  const isPortfolioWindow = ["About Me", "Experience", "Skills", "Projects"].includes(win.appId);
 
   const initialWidth = isMobile
     ? screenWidth

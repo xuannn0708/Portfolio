@@ -67,6 +67,74 @@
   animation: startup-draw 2.35s linear forwards;
 }
 
+.portfolio-shortcuts {
+  position: absolute;
+  z-index: 1;
+  top: 38px;
+  left: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 92px;
+  width: 282px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.portfolio-shortcut {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 3px;
+  min-width: 0;
+  padding: 4px 2px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  pointer-events: auto;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, .8);
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.portfolio-shortcut:hover,
+.portfolio-shortcut:focus-visible {
+  background: rgba(255, 255, 255, .16);
+  outline: none;
+}
+
+.portfolio-shortcut:active { transform: scale(.96); }
+
+.portfolio-shortcut-icon {
+  position: relative;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .38);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(255,255,255,.96), rgba(226,229,236,.82));
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 1px 1px rgba(255,255,255,.8);
+  color: var(--shortcut-color);
+  text-shadow: none;
+}
+
+.portfolio-shortcut-icon > svg:first-child { width: 29px; height: 29px; }
+.portfolio-shortcut-folder { border-radius: 13px; background: linear-gradient(160deg, #ffc842, #ff9e00); color: #fff; }
+.portfolio-shortcut-folder > svg:first-child { width: 38px; height: 38px; fill: rgba(255,255,255,.16); }
+.portfolio-shortcut-external { position: absolute; right: 3px; bottom: 3px; width: 12px !important; height: 12px !important; color: rgba(50,50,55,.65); }
+.portfolio-shortcut-label { max-width: 82px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10px; line-height: 14px; }
+
+@media (max-width: 767px) {
+  .portfolio-shortcuts { top: 34px; left: 6px; width: min(234px, 58vw); grid-auto-rows: 74px; }
+  .portfolio-shortcut { gap: 1px; padding: 2px; }
+  .portfolio-shortcut-icon { width: 38px; height: 38px; border-radius: 12px; }
+  .portfolio-shortcut-icon > svg:first-child { width: 23px; height: 23px; }
+  .portfolio-shortcut-folder > svg:first-child { width: 31px; height: 31px; }
+  .portfolio-shortcut-label { font-size: 9px; }
+}
+
 @keyframes startup-load {
   0% { transform: scaleX(0); }
   82% { transform: scaleX(0.78); }
