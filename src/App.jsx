@@ -15,7 +15,7 @@ export default function App() {
     const nextStage = { boot: "hello", hello: "leaving", leaving: "complete" }[introStage];
     if (!nextStage) return undefined;
 
-    const delay = introStage === "boot" ? 2500 : introStage === "hello" ? 2400 : 850;
+    const delay = introStage === "boot" ? 2500 : introStage === "hello" ? 3600 : 850;
     const timer = window.setTimeout(() => setIntroStage(nextStage), delay);
     return () => window.clearTimeout(timer);
   }, [introStage]);
@@ -36,9 +36,13 @@ export default function App() {
               <div className="startup-progress"><span /></div>
             </div>
           ) : (
-            <div className="startup-hello-wrap" role="img" aria-label="hello">
-              <span className="startup-hello-word" aria-hidden="true">hello</span>
-            </div>
+            <svg className="startup-hello" viewBox="0 0 320 140" role="img" aria-label="hello">
+              <path
+                className="startup-hello-stroke"
+                pathLength="1"
+                d="M18 116 C28 112 40 57 48 25 C52 10 61 13 59 29 C55 52 43 91 43 112 C43 125 51 122 58 108 C66 89 76 80 85 82 C96 84 95 100 103 109 C105 98 117 87 126 91 C136 95 126 105 117 109 C107 113 104 120 112 124 C123 129 138 117 148 102 C158 80 164 35 173 19 C179 8 185 14 182 29 C178 53 165 91 162 111 C160 124 169 118 176 105 C188 82 195 38 204 20 C210 8 216 16 212 31 C207 56 195 91 193 111 C192 124 201 117 209 105 C218 91 228 80 236 84 C246 89 240 102 230 109 C222 115 212 115 211 106 C210 98 222 91 231 93 C243 95 244 112 251 119 C261 128 280 115 298 99"
+              />
+            </svg>
           )}
         </section>
       )}
