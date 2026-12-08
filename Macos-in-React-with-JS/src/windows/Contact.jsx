@@ -121,7 +121,7 @@ const Contact = () => {
           Open for work and collaboration. Write me if you need something built.
         </p>
         <p>
-          swastik15.sharma.work@gmail.com
+          feilongdexuan@gmail.com
         </p>
         <ul>
           {socials.map(({id, bg, link, icon, text}) => (

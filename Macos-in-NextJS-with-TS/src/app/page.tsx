@@ -96,7 +96,7 @@ const App = () => {
             <IosLayout />
           ) : (
             <>
-              <AsciiHover text="hey i am swastik swlcom to my portfolio" />
+              <AsciiHover text="hey i am dexuan swlcom to my portfolio" />
               <NavBar />
               <Welcome />
               <Dock />
