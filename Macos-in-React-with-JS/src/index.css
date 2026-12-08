@@ -727,11 +727,12 @@ body {
 .boot-sequence__hello-stroke {
   fill: none;
   stroke: currentColor;
-  stroke-width: 5px;
+  stroke-width: 1.1px;
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  font: 82px Pacifico, cursive;
 }
 
 .boot-sequence--hello {
@@ -766,7 +767,11 @@ body {
 @keyframes boot-progress-appear { to { opacity: 1; } }
 @keyframes boot-progress-fill { to { transform: scaleX(1); } }
 @keyframes hello-appear { to { opacity: 1; transform: translateY(0); } }
-@keyframes hello-draw { to { stroke-dashoffset: 0; } }
+@keyframes hello-draw {
+  0% { stroke-dashoffset: 1000; fill: transparent; }
+  78% { fill: transparent; }
+  100% { stroke-dashoffset: 0; fill: currentColor; }
+}
 @keyframes boot-screen-lift { to { transform: translateY(-100%); visibility: hidden; } }
 
 @media (prefers-reduced-motion: reduce) {
