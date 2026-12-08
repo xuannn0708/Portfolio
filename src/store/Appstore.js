@@ -28,7 +28,7 @@ export const useAppStore = create((set, get) => ({
     return { isDarkMode: next };
   }),
 
-  openApp: (appId, component) =>
+  openApp: (appId, component, initialRect = null) =>
     set((state) => {
       const newZ = state.maxZ + 1;
       return {
@@ -39,6 +39,7 @@ export const useAppStore = create((set, get) => ({
             id: Date.now(),
             appId,
             component,
+            initialRect,
             minimized: false,
             maximized: false,
             z: newZ,

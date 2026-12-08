@@ -34,15 +34,18 @@ export default function AppWindow({ window: win }) {
   const isPhone = win.appId === "Phone";
   const isContacts = win.appId === "Contacts";
   const isReminders = win.appId === "Reminders";
+  const isPortfolioWindow = ["Experience", "Skills", "Projects"].includes(win.appId);
 
   const initialWidth = isMobile
     ? screenWidth
+    : win.initialRect ? screenWidth * win.initialRect.width
     : (isMail || isMaps || isFaceTime) ? screenWidth * 0.65 : (isMessages || isFinder || isPhone || isContacts || isReminders) ? screenWidth * 0.55 : isLaunchpad ? screenWidth * 0.45 : screenWidth * 0.7;
   const initialHeight = isMobile
-    ? Math.max(300, screenHeight - 28 - 56) // Account for TopBar (28px) and Dock (56px) on mobile
+    ? win.initialRect ? Math.max(300, screenHeight * win.initialRect.height) : Math.max(300, screenHeight - 28 - 56) // Account for TopBar (28px) and Dock (56px) on mobile
+    : win.initialRect ? screenHeight * win.initialRect.height
     : (isMessages || isFinder || isMail || isMaps || isFaceTime || isPhone || isContacts || isReminders) ? screenHeight * 0.72 : isLaunchpad ? screenHeight * 0.65 : screenHeight * 0.76;
-  const initialX = isMobile ? 0 : Math.max(50, (screenWidth - initialWidth) / 2);
-  const initialY = isMobile ? 28 : Math.max(40, (screenHeight - initialHeight) / 2 - 20);
+  const initialX = isMobile ? 0 : win.initialRect ? screenWidth * win.initialRect.x : Math.max(50, (screenWidth - initialWidth) / 2);
+  const initialY = isMobile ? 28 : win.initialRect ? screenHeight * win.initialRect.y : Math.max(40, (screenHeight - initialHeight) / 2 - 20);
 
   // Track current size and position
   const [windowState, setWindowState] = useState({
@@ -225,6 +228,8 @@ export default function AppWindow({ window: win }) {
                     ? isDarkMode
                       ? "bg-[#1e1e1e] text-white"
                       : "bg-white text-gray-900 shadow-2xl"
+                  : isPortfolioWindow
+                    ? "bg-[#f3f3f6] text-zinc-900 border border-white/70 shadow-2xl"
                   : win.appId === "Photos" || win.appId === "Music" || win.appId === "Notes" || win.appId === "Finder" || win.appId === "TextEdit" || win.appId === "PDFViewer" || win.appId === "Trash" || win.appId === "Messages" || win.appId === "Mail" || win.appId === "Maps" || win.appId === "Phone" || win.appId === "Calendar" || win.appId === "Contacts" || win.appId === "Reminders"
                     ? isDarkMode
                       ? "bg-[#1e1e1e] text-white border border-white/10"
@@ -240,7 +245,7 @@ export default function AppWindow({ window: win }) {
               {/* Title Bar - Skip for Photos, Music, Safari, Finder, Notes, TextEdit, PDFViewer, Trash, Launchpad, Messages, Mail, Maps, FaceTime, Phone, Calendar, Contacts, and Reminders since they integrate their own */}
               {win.appId !== "Photos" && win.appId !== "Music" && win.appId !== "Safari" && win.appId !== "Notes" && win.appId !== "Finder" && win.appId !== "TextEdit" && win.appId !== "PDFViewer" && win.appId !== "Trash" && win.appId !== "Launchpad" && win.appId !== "Messages" && win.appId !== "Mail" && win.appId !== "Maps" && win.appId !== "FaceTime" && win.appId !== "Phone" && win.appId !== "Calendar" && win.appId !== "Contacts" && win.appId !== "Reminders" && (
                 <div 
-                  className={`window-drag-handle relative h-11 bg-linear-to-b from-white/10 to-transparent flex items-center cursor-grab active:cursor-grabbing select-none ${
+                  className={`window-drag-handle relative h-11 flex items-center cursor-grab active:cursor-grabbing select-none ${isPortfolioWindow ? "bg-linear-to-b from-white to-[#e7e7e9]" : "bg-linear-to-b from-white/10 to-transparent"} ${
                     win.maximized ? "" : "rounded-t-xl"
                   }`}
                   onDoubleClick={handleMaximize}
@@ -251,14 +256,14 @@ export default function AppWindow({ window: win }) {
                   </div>
  
                   {/* Center Title */}
-                  <div className="absolute left-1/2 -translate-x-1/2 text-white/80 font-medium text-sm tracking-wide pointer-events-none">
+                  <div className={`absolute left-1/2 -translate-x-1/2 font-medium text-sm tracking-wide pointer-events-none ${isPortfolioWindow ? "text-zinc-700" : "text-white/80"}`}>
                     {win.appId}
                   </div>
                 </div>
               )}
  
               {/* App Content */}
-              <div className={`flex-1 overflow-hidden flex flex-col ${win.appId === "Photos" || win.appId === "Music" || win.appId === "Safari" || win.appId === "Notes" || win.appId === "Finder" || win.appId === "TextEdit" || win.appId === "PDFViewer" || win.appId === "Trash" || win.appId === "Launchpad" || win.appId === "Messages" || win.appId === "Calendar" ? "" : "text-white bg-black/20"}`}>
+              <div className={`flex-1 overflow-hidden flex flex-col ${isPortfolioWindow || win.appId === "Photos" || win.appId === "Music" || win.appId === "Safari" || win.appId === "Notes" || win.appId === "Finder" || win.appId === "TextEdit" || win.appId === "PDFViewer" || win.appId === "Trash" || win.appId === "Launchpad" || win.appId === "Messages" || win.appId === "Calendar" ? "" : "text-white bg-black/20"}`}>
                 <Suspense fallback={<div className="flex-1 flex items-center justify-center text-xs text-gray-400">Loading...</div>}>
                   {React.cloneElement(win.component, { windowId: win.id, maximized: win.maximized, isDragging, isResizing })}
                 </Suspense>

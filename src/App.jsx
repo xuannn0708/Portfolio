@@ -1,15 +1,31 @@
 import { useEffect, useState } from "react";
 import Desktop from "./layouts/DesktopWindow";
 import { useAppStore } from "./store/Appstore";
+import PortfolioWindow from "./app/PortfolioWindow";
 
 /** Portfolio mode starts straight on the desktop; no account or lock flow. */
 export default function App() {
   const isDarkMode = useAppStore((state) => state.isDarkMode);
+  const openApp = useAppStore((state) => state.openApp);
   const [introStage, setIntroStage] = useState("boot");
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", isDarkMode);
   }, [isDarkMode]);
+
+  useEffect(() => {
+    const existing = useAppStore.getState().windows;
+    if (existing.some((win) => ["Experience", "Skills", "Projects"].includes(win.appId))) return;
+
+    if (window.innerWidth < 768) {
+      openApp("Skills", <PortfolioWindow section="Skills" />, { x: 0, y: 0.04, width: 1, height: 0.78 });
+      return;
+    }
+
+    openApp("Experience", <PortfolioWindow section="Experience" />, { x: 0.226, y: 0.063, width: 0.496, height: 0.83 });
+    openApp("Projects", <PortfolioWindow section="Projects" />, { x: 0.655, y: 0.268, width: 0.279, height: 0.625 });
+    openApp("Skills", <PortfolioWindow section="Skills" />, { x: 0.17, y: 0.241, width: 0.495, height: 0.632 });
+  }, [openApp]);
 
   useEffect(() => {
     const nextStage = { boot: "hello", hello: "leaving", leaving: "complete" }[introStage];
