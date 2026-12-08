@@ -23,10 +23,10 @@ export const AboutSection = () => {
   const features = ["Full-stack expertise", "Clean, maintainable code", "Performance optimization", "Agile methodology", "24/7 support", "Timely delivery"];
 
   const socialLinks = [
-    { icon: <Github className="h-5 w-5" />, href: "https://www.github.com/sahilmd01" },
-    { icon: <Linkedin className="h-5 w-5" />, href: "https://www.linkedin.com/in/codewithkinu" },
+    { icon: <Github className="h-5 w-5" />, href: "https://github.com/xuannn0708" },
+    { icon: <Linkedin className="h-5 w-5" />, href: "https://www.linkedin.com/in/dexuan-ding-939443124/" },
     { icon: <Twitter className="h-5 w-5" />, href: "#" },
-    { icon: <Mail className="h-5 w-5" />, href: "mailto:sahilmd.dev@gmail.com" }
+    { icon: <Mail className="h-5 w-5" />, href: "feilongdexuan@gmail.com" }
   ];
 
   const tabContent = {
