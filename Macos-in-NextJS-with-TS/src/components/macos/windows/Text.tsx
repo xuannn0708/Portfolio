@@ -1,15 +1,17 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { WindowControls } from '#components'
 import WindowWrapper from '#hoc/WindowWrapper'
 import useWindowStore from '#store/window'
 
 const Text = () => {
   const data = useWindowStore(state => state.windows.txtfile?.data);
+  const [imageExpanded, setImageExpanded] = useState(false)
   // Hooks must be declared unconditionally at the top level
 
   if (!data) return null
 
   const { name, image, subtitle, description } = data
+  const isAboutMe = name === 'AboutMe.txt'
 
   return (
     <div className="flex flex-col h-full bg-white text-gray-900">
@@ -25,12 +27,24 @@ const Text = () => {
       <div className="flex-1 min-h-0 overflow-y-auto p-5 space-y-6 bg-white">
         {image ? (
   <div className="w-full">
-    <img
-      src={image}
-      alt={name}
-      loading='lazy'
-      className="block w-auto max-w-[150px] max-h-[220px] h-auto object-contain rounded-xl mx-auto"
-    />
+    <button
+      type="button"
+      disabled={!isAboutMe}
+      aria-label={imageExpanded ? 'Shrink portrait' : 'Enlarge portrait'}
+      aria-expanded={isAboutMe && imageExpanded}
+      onClick={() => isAboutMe && setImageExpanded((expanded) => !expanded)}
+      className="block w-fit max-w-full mx-auto p-0 border-0 bg-transparent cursor-zoom-in disabled:cursor-default"
+    >
+      <img
+        src={image}
+        alt={name}
+        loading='lazy'
+        className={imageExpanded && isAboutMe
+          ? "block w-auto max-w-[280px] max-h-[360px] h-auto object-contain rounded-xl mx-auto"
+          : "block w-auto max-w-[100px] max-h-[150px] h-auto object-contain rounded-xl mx-auto"
+        }
+      />
+    </button>
   </div>
 ) : null}
 
