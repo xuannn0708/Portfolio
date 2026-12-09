@@ -990,7 +990,7 @@ const ABOUT_LOCATION = {
       fileType: "txt",
       position: "top-18 left-50",
       subtitle: "Meet the Developer Behind the Code",
-      image: "/images/dexuan.png",
+      image: "/images/dexuan-contact.png",
       description: [
         "I’m Dexuan, a frontend developer based in India, focused on building fast, responsive, and visually sharp web interfaces. I work mainly with React, JavaScript, and modern tooling to craft smooth user experiences backed by clean, maintainable code.",
         "I care about performance, clarity, and UI polish whether it’s reducing load times, solving annoying UX problems, or animating micro-interactions with GSAP. If something feels slow or clunky, I fix it. Simple.",
