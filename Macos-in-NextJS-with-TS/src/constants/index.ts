@@ -156,28 +156,28 @@ const socials = [
     text: "Github",
     icon: "/icons/github.svg",
     bg: "#f4656b",
-    link: "https://github.com/SwastikSharma15",
+    link: "https://github.com/xuannn0708",
   },
   {
     id: 4,
     text: "LinkedIn",
     icon: "/icons/linkedin.svg",
     bg: "#05b6f6",
-    link: "https://www.linkedin.com/in/swastik15sharma/",
+    link: "https://www.linkedin.com/in/dexuan-ding-939443124/",
   },
   {
     id: 2,
     text: "Youtube",
     icon: "/icons/youtube.svg",
     bg: "#4bcb63",
-    link: "https://www.youtube.com/@SpeedX_",
+    link: "https://www.youtube.com/@%E5%8C%97%E6%9E%81%E3%81%A5%E8%8E%9C%E8%93%9D",
   },
   {
     id: 3,
     text: "Discord",
     icon: "/icons/discord.svg",
     bg: "#ff866b",
-    link: "https://discord.gg/sSxmkzXwv4",
+    link: "https://discord.com/users/832824940586729482",
   },
 ];
 
