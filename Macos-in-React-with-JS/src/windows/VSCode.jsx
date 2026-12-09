@@ -33,7 +33,7 @@ const VSCode = () => {
         <WindowControls target="vscode" />
         <h2>VS Code Web IDE</h2>
         <a
-          href="https://vs-code-web-ide.vercel.app/"
+          href="https://vs-code-nine-phi.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
           title="Open VS Code in New Tab"
@@ -68,7 +68,7 @@ const VSCode = () => {
           />
         )}
         <iframe
-          src="https://vs-code-web-ide.vercel.app/"
+          src="https://vs-code-nine-phi.vercel.app/"
           style={{
             width: '100%',
             height: '100%',
