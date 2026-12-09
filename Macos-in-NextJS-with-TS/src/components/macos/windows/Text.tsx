@@ -5,7 +5,6 @@ import useWindowStore from '#store/window'
 
 const Text = () => {
   const data = useWindowStore(state => state.windows.txtfile?.data);
-  const isMaximized = useWindowStore(state => !!state.windows.txtfile?.isMaximized);
   // Hooks must be declared unconditionally at the top level
 
   if (!data) return null
@@ -30,11 +29,7 @@ const Text = () => {
       src={image}
       alt={name}
       loading='lazy'
-      className={
-        isMaximized
-          ? "w-full h-auto max-h-[45vh] object-contain rounded-xl mx-auto"
-          : "w-full h-auto object-contain rounded"
-      }
+      className="w-full max-w-[320px] max-h-[300px] h-auto object-contain rounded-xl mx-auto"
     />
   </div>
 ) : null}
