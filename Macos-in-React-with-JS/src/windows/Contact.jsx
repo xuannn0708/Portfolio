@@ -111,7 +111,7 @@ const Contact = () => {
           loading='lazy'
           className={clsx(
             'object-cover object-center rounded-xl',
-            isMaximized ? 'w-40 h-40' : 'w-28 h-28'
+            isMaximized ? 'w-40 h-40' : 'w-30 h-30'
           )}
           style={{ objectPosition: 'center top' }}
         />

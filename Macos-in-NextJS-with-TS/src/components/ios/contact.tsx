@@ -70,7 +70,7 @@ export const ContactApp = () => {
           src='/images/dexuan.png'
           alt='Dexuan'
           loading='lazy'
-          className='w-28 h-28 object-cover object-top rounded-full shadow-md border-2 border-white'
+          className='w-30 h-30 object-cover object-top rounded-full shadow-md border-2 border-white'
         />
         <h2 className="text-2xl font-semibold mt-4 text-black">Ding Dexuan</h2>
         <p className="text-[#8e8e93] text-sm mt-1">Open for work & collaboration</p>
