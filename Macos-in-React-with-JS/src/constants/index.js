@@ -130,15 +130,15 @@ const blogPosts = [
 const techStack = [
   {
     category: "Frontend",
-    items: ["React.js", "JavaScript", "TypeScript", "HTML5", "Vite"],
+    items: ["PHP", "JavaScript", "TypeScript", "HTML"],
   },
   {
     category: "Styling",
-    items: ["Tailwind CSS", "GSAP", "CSS3"],
+    items: ["CSS"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Python", "REST APIs"],
+    items: ["Node.js", "Python"],
   },
   {
     category: "Database",
@@ -146,7 +146,7 @@ const techStack = [
   },
   {
     category: "Dev Tools",
-    items: ["Git", "GitHub", "Axios", "Jest", "Figma"],
+    items: ["Git", "GitHub", "Figma"],
   }
 ];
 
@@ -170,7 +170,7 @@ const socials = [
     text: "Youtube",
     icon: "/icons/youtube.svg",
     bg: "#4bcb63",
-    link: "https://www.youtube.com/@SpeedX_",
+    link: "https://www.youtube.com/@%E5%8C%97%E6%9E%81%E3%81%A5%E8%8E%9C%E8%93%9D",
   },
   {
     id: 3,
@@ -680,13 +680,13 @@ const ABOUT_LOCATION = {
       subtitle: "Tech Stack",
       description: [
         "⚙️ Frontend:",
-        "React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, GSAP",
+        "React.js, JavaScript, HTML, CSS",
         "",
         "🧠 State Management:",
         "Redux, Redux Toolkit, Zustand",
         "",
         "🛠️ Tools & Build Systems:",
-        "Vite, npm, Git, GitHub, Axios, Jest, Figma",
+        "npm, Git, GitHub,Figma",
         "",
         "🎨 UI & Workflow:",
         "Responsive Design, Component Architecture, Animations, Micro-interactions, Performance Optimization, Accessibility Basics",
