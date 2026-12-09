@@ -29,7 +29,7 @@ const Text = () => {
       src={image}
       alt={name}
       loading='lazy'
-      className="block w-auto max-w-[300px] max-h-[400px] h-auto object-contain rounded-xl mx-auto"
+      className="block w-auto max-w-[150px] max-h-[220px] h-auto object-contain rounded-xl mx-auto"
     />
   </div>
 ) : null}
