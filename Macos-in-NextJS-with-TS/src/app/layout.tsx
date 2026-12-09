@@ -103,7 +103,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning className={`${georama.variable} ${robotoMono.variable}`}>
       <head>
         <link rel="icon" href="/swastik_logo_border.ico" sizes="any" />
-        <link rel="preload" href="/images/gal9.webp" as="image" type="image/webp" fetchPriority="high" />
+        <link rel="preload" href="/images/gal4.webp" as="image" type="image/webp" fetchPriority="high" />
         
         {/* Schema.org JSON-LD */}
         <Script id="schema-website" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
