@@ -5,7 +5,8 @@ A sleek, macOS-inspired portfolio website.
 ## Previews
 
 ### macOS Desktop View
-![macOS Preview](./Macos-in-NextJS-with-TS/public/preview_mac.png)
+<img width="1919" height="915" alt="image" src="https://github.com/user-attachments/assets/bd362126-dbc0-4398-8588-bfc5b0bd4b49" />
+
 
 
 ## Project Versions
