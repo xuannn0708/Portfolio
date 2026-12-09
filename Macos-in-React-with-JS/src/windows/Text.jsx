@@ -43,7 +43,7 @@ const Text = () => {
         loading='lazy'
         className={imageExpanded && isAboutMe
           ? "block w-[320px] h-[400px] max-w-full object-cover object-top rounded-xl mx-auto"
-          : "block w-[280px] h-[330px] max-w-full object-cover object-top rounded-xl mx-auto"
+          : "block w-[280px] h-[280px] max-w-full object-cover object-top rounded-xl mx-auto"
         }
       />
     </button>
