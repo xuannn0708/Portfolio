@@ -9,7 +9,7 @@ import clsx from 'clsx'
 
 const Contact = () => {
   const isMaximized = useWindowStore(state => state.windows.contact?.isMaximized);
-  const email = 'swastik15.sharma.work@gmail.com'
+  const email = 'feilongdexuan@gmail.com'
   const [showModal, setShowModal] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
   const [result, setResult] = useState('')
@@ -107,7 +107,7 @@ const Contact = () => {
       <div className='p-5 space-y-5'>
         <img
           src='/images/swastik_2.jpeg'
-          alt='Swastik'
+          alt='Dexuan'
           loading='lazy'
           className={clsx(
             'object-cover object-top rounded-xl',

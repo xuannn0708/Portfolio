@@ -156,14 +156,14 @@ const socials = [
     text: "Github",
     icon: "/icons/github.svg",
     bg: "#f4656b",
-    link: "https://github.com/SwastikSharma15",
+    link: "https://github.com/xuannn0708",
   },
   {
     id: 4,
     text: "LinkedIn",
     icon: "/icons/linkedin.svg",
     bg: "#05b6f6",
-    link: "https://www.linkedin.com/in/swastik15sharma/",
+    link: "https://www.linkedin.com/in/dexuan-ding-939443124/",
   },
   {
     id: 2,
@@ -177,7 +177,7 @@ const socials = [
     text: "Discord",
     icon: "/icons/discord.svg",
     bg: "#ff866b",
-    link: "https://discord.gg/sSxmkzXwv4",
+    link: "https://discord.com/users/832824940586729482",
   },
 ];
 
@@ -959,20 +959,20 @@ const ABOUT_LOCATION = {
     },
     {
       id: 2,
-      name: "Swastik.linkedin",
+      name: "Dexuan.linkedin",
       icon: "/images/safari.webp",
       kind: "file",
       fileType: "url",
-      href: "https://www.linkedin.com/in/swastik15sharma/",
+      href: "https://www.linkedin.com/in/dexuan-ding-939443124/",
       position: "top-60 left-50",
     },
     {
       id: 3,
-      name: "Swastik.github",
+      name: "Dexuan.github",
       icon: "/images/plain.png",
       kind: "file",
       fileType: "fig",
-      href: "https://github.com/SwastikSharma15",
+      href: "https://github.com/xuannn0708",
       position: "top-60 left-95",
     },
     {
@@ -985,7 +985,7 @@ const ABOUT_LOCATION = {
       subtitle: "Meet the Developer Behind the Code",
       image: "/images/swastik.webp",
       description: [
-        "I’m Swastik, a frontend developer based in India, focused on building fast, responsive, and visually sharp web interfaces. I work mainly with React, JavaScript, and modern tooling to craft smooth user experiences backed by clean, maintainable code.",
+        "I’m Dexuan, a frontend developer based in India, focused on building fast, responsive, and visually sharp web interfaces. I work mainly with React, JavaScript, and modern tooling to craft smooth user experiences backed by clean, maintainable code.",
         "I care about performance, clarity, and UI polish whether it’s reducing load times, solving annoying UX problems, or animating micro-interactions with GSAP. If something feels slow or clunky, I fix it. Simple.",
         "Outside coding, I work on video editing. It sharpens my eye for pacing, composition, and visual flow skills I carry directly into UI design and motion on the web. Whether it’s timing cuts in a timeline or timing animations in GSAP, the mindset is the same: make every frame feel intentional.",
       ],
@@ -1098,7 +1098,7 @@ const TRASH_LOCATION = {
       icon: "/images/safari.webp",
       kind: "file",
       fileType: "url",
-      href: "https://swastiksharma15.github.io/Portfolio/",
+      href: "https://github.com/xuannn0708/Portfolio",
       position: "top-10 right-10",
     },
   ],

@@ -25,13 +25,13 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: 'Swastik Sharma | Frontend Developer Portfolio | Swastik Macolio',
-    template: '%s | Swastik Sharma'
+    default: 'Ding Dexuan | Frontend Developer Portfolio | Ding Dexuan',
+    template: '%s | Ding Dexuan'
   },
   description: 'A fully interactive macOS and iOS-style portfolio built with Next.js and TypeScript, featuring a draggable dock, window management system, custom apps (Music Player, Gallery, Resume, Projects, Terminal, Finder, etc.), smooth GSAP animations, and native-like UI interactions. Designed to feel like a functional operating system running seamlessly inside your browser across all devices.',
-  applicationName: 'Swastik Macolio',
+  applicationName: 'Ding Dexuan',
   keywords: [
-    'Swastik Sharma',
+    'Ding Dexuan',
     'Frontend Developer',
     'React Developer',
     'Next.js Developer',
@@ -46,16 +46,16 @@ export const metadata: Metadata = {
     'macOS Portfolio',
     'Interactive Website'
   ],
-  authors: [{ name: 'Swastik Sharma', url: 'https://www.swastikmacolio.in' }],
-  creator: 'Swastik Sharma',
-  publisher: 'Swastik Sharma',
+  authors: [{ name: 'Ding Dexuan', url: 'https://xuannn0708.github.io/Portfolio/' }],
+  creator: 'Ding Dexuan',
+  publisher: 'Ding Dexuan',
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
   alternates: {
-    canonical: 'https://www.swastikmacolio.in/',
+    canonical: 'https://xuannn0708.github.io/Portfolio/',
   },
   robots: {
     index: true,
@@ -71,24 +71,24 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://www.swastikmacolio.in/',
-    siteName: 'Swastik Sharma Portfolio',
-    title: 'Swastik Sharma | Frontend Developer Portfolio',
+    url: 'https://xuannn0708.github.io/Portfolio/',
+    siteName: 'Ding Dexuan Portfolio',
+    title: 'Ding Dexuan | Frontend Developer Portfolio',
     description: 'A fully interactive macOS and iOS-style portfolio built with Next.js and TypeScript, featuring a draggable dock, window management system, custom apps (Music Player, Gallery, Resume, Projects, Terminal, Finder, etc.), smooth GSAP animations, and native-like UI interactions. Designed to feel like a functional operating system running seamlessly inside your browser across all devices.',
     images: [
       {
-        url: 'https://www.swastikmacolio.in/preview.png',
+        url: 'https://github.com/xuannn0708/Portfolio/blob/main/Macos-in-NextJS-with-TS/public/preview_mac.png',
         width: 1200,
         height: 630,
-        alt: 'Swastik Sharma Portfolio Preview',
+        alt: 'Ding Dexuan Portfolio Preview',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Swastik Sharma | Frontend Developer Portfolio',
+    title: 'Ding Dexuan | Frontend Developer Portfolio',
     description: 'A fully interactive macOS and iOS-style portfolio built with Next.js and TypeScript, featuring a draggable dock, window management system, custom apps (Music Player, Gallery, Resume, Projects, Terminal, Finder, etc.), smooth GSAP animations, and native-like UI interactions. Designed to feel like a functional operating system running seamlessly inside your browser across all devices.',
-    creator: '@swastiksharma',
+    creator: '@dingdexuan',
     images: ['https://www.swastikmacolio.in/preview.png'],
   },
   category: 'technology',
@@ -110,12 +110,12 @@ export default function RootLayout({
           {
             "@context": "https://schema.org",
             "@type": "WebSite",
-            "name": "Swastik Sharma Portfolio - Swastik Sharma Macolio",
-            "alternateName": "Swastik Macolio",
-            "url": "https://www.swastikmacolio.in/",
+            "name": "Ding Dexuan Portfolio - Ding Dexuan",
+            "alternateName": "Ding Dexuan",
+            "url": "https://xuannn0708.github.io/Portfolio/",
             "logo": "https://www.swastikmacolio.in/swastik_logo_borderr.png",
-            "description": "Frontend developer portfolio showcasing React projects, UI experiments, articles and gallery by Swastik Sharma.",
-            "keywords": "Swastik Sharma, swastik sharma macolio, frontend developer, React developer, portfolio",
+            "description": "Frontend developer portfolio showcasing React projects, UI experiments, articles and gallery by Ding Dexuan.",
+            "keywords": "Ding Dexuan, Ding Dexuan, frontend developer, React developer, portfolio",
             "potentialAction": {
               "@type": "SearchAction",
               "target": "https://www.swastikmacolio.in/?q={search_term_string}",
@@ -127,16 +127,16 @@ export default function RootLayout({
           {
             "@context": "https://schema.org",
             "@type": "Person",
-            "name": "Swastik Sharma",
-            "alternateName": "Swastik Macolio",
-            "url": "https://www.swastikmacolio.in/",
+            "name": "Ding Dexuan",
+            "alternateName": "Ding Dexuan",
+            "url": "https://xuannn0708.github.io/Portfolio/",
             "logo": "https://www.swastikmacolio.in/swastik_logo_borderr.png",
             "jobTitle": "Frontend Developer",
             "description": "Frontend Developer specializing in React, JavaScript, and modern web technologies",
             "knowsAbout": ["React", "JavaScript", "Frontend Development", "UI/UX Design", "Web Development", "Vite", "Tailwind CSS", "GSAP"],
             "sameAs": [
-              "https://www.linkedin.com/in/swastik15sharma/",
-              "https://github.com/swastiksharma15",
+              "https://www.linkedin.com/in/dexuan-ding-939443124/",
+              "https://github.com/xuannn0708",
               "https://www.youtube.com/@SpeedX_"
             ]
           }

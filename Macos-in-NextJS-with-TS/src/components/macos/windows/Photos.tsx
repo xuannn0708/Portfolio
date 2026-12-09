@@ -8,7 +8,7 @@ const Photos = () => {
   const openWindow = useWindowStore(state => state.openWindow);
   const focusWindow = useWindowStore(state => state.focusWindow);
 
-  const email = 'swastik15.sharma.work@gmail.com';
+  const email = 'feilongdexuan@gmail.com';
 
   return (
     <div className="flex flex-col h-full">

@@ -5,7 +5,7 @@ import { useForm } from 'react-hook-form'
 import clsx from 'clsx'
 
 export const ContactApp = () => {
-  const email = 'swastik15.sharma.work@gmail.com'
+  const email = 'feilongdexuan@gmail.com'
   const [showModal, setShowModal] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
   const [result, setResult] = useState('')
@@ -68,11 +68,11 @@ export const ContactApp = () => {
       <div className="flex flex-col items-center pt-8 pb-4">
         <img
           src='/images/swastik_2.jpeg'
-          alt='Swastik'
+          alt='Dexuan'
           loading='lazy'
           className='w-28 h-28 object-cover object-top rounded-full shadow-md border-2 border-white'
         />
-        <h2 className="text-2xl font-semibold mt-4 text-black">Swastik Sharma</h2>
+        <h2 className="text-2xl font-semibold mt-4 text-black">Ding Dexuan</h2>
         <p className="text-[#8e8e93] text-sm mt-1">Open for work & collaboration</p>
       </div>
 
@@ -163,7 +163,7 @@ export const ContactApp = () => {
                     <label className='w-20 text-[17px] text-black'>To:</label>
                     <input
                       type='text'
-                      value="Swastik Sharma"
+                      value="Ding Dexuan"
                       disabled
                       className='flex-1 text-[17px] outline-none text-[#8e8e93] bg-transparent'
                     />
