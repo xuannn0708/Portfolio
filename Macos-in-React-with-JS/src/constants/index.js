@@ -938,7 +938,7 @@ const WORK_LOCATION = {
     },
 
 
-  ],
+  ].filter((project) => ["Kurae", "PentaGo Online", "Cyberpunk"].includes(project.name)),
 };
 
 const ABOUT_LOCATION = {
