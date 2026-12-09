@@ -1,6 +1,6 @@
 "use client"
 
-import { ArrowRight, BookOpen, Lock } from "lucide-react"
+import { BookOpen, Lock } from "lucide-react"
 import { blogPosts } from "@/constants"
 import { HomeIndicator } from "@/components/ios/home-indicator"
 
@@ -30,7 +30,7 @@ export function SafariApp() {
             </p>
 
             <div className="flex flex-col gap-4">
-              {blogPosts.map(({ id, image, title, date, link }) => (
+              {blogPosts.map(({ id, image, title, date }) => (
                 <div
                   key={id}
                   className="bg-white rounded-2xl border border-gray-200/50 p-3 shadow-sm hover:shadow-md transition-all flex items-start gap-4"
@@ -55,15 +55,6 @@ export function SafariApp() {
                         {title}
                       </h3>
                     </div>
-                    <a
-                      href={link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[11px] font-semibold text-blue-600 hover:text-blue-500 flex items-center gap-0.5 mt-2 self-start"
-                    >
-                      <span>Read post</span>
-                      <ArrowRight className="h-3 w-3" />
-                    </a>
                   </div>
                 </div>
               ))}

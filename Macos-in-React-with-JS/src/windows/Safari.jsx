@@ -1,7 +1,7 @@
 import { WindowControls } from '#components'
 import { blogPosts } from '#constants'
 import WindowWrapper from '#hoc/WindowWrapper'
-import { ChevronLeft, ChevronRight, Copy, MoveRight, PanelLeft, Plus, Search, Share, ShieldHalf } from 'lucide-react/dist/esm/icons'
+import { ChevronLeft, ChevronRight, Copy, PanelLeft, Plus, Search, Share, ShieldHalf } from 'lucide-react/dist/esm/icons'
 import React from 'react'
 
 const Safari = () => {
@@ -36,7 +36,7 @@ const Safari = () => {
           My Developer Blogs
         </h2>
         <div className='space-y-8'>
-          {blogPosts.map(({id, image, title, date, link}) => (
+          {blogPosts.map(({id, image, title, date}) => (
             <div key={id} className='blog-post'>
               <div className='col-span-2 '>
                 <img 
@@ -48,9 +48,6 @@ const Safari = () => {
               <div className='content'>
                 <p>{date}</p>
                 <h3>{title}</h3>
-                <a href={link} target='_blank' rel='noopener noreferrer'>
-                  Check out the full post <MoveRight className='icon-hover' />
-                </a>
               </div>
             </div>
           ))}

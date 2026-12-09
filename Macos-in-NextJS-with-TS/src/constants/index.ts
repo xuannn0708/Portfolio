@@ -109,21 +109,18 @@ const blogPosts = [
     date: "July 5, 2025",
     title: "Mastering Frontend Performance: Speed Up Your Website",
     image: "/images/blog3.png",
-    link: "https://swastiksharma15.github.io/Portfolio/blogs.html#post-4",
   },
   {
     id: 1,
     date: "June 10, 2025",
     title: "Developing Dynamic Web Experiences Using React",
     image: "/images/blog1.png",
-    link: "https://swastiksharma15.github.io/Portfolio/blogs.html#post-1",
   },
   {
     id: 3,
     date: "May 20, 2025",
     title: "CSS Animations: Bringing Your Website to Life",
     image: "/images/blog2.png",
-    link: "https://swastiksharma15.github.io/Portfolio/blogs.html#post-3",
   },
 ];
 
