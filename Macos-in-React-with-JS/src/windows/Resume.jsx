@@ -4,14 +4,14 @@ import { Download, ExternalLink } from "lucide-react/dist/esm/icons";
 import React from "react";
 
 const Resume = () => {
-  const resumePath = "files/Swastik_Sharma_Frontend_Developer_Resume.pdf";
+  const resumePath = "files/DING_DEXUAN_Resume.pdf";
 
   return (
     <div className="flex flex-col h-full">
       {/* Header */}
       <div id="window-header">
         <WindowControls target="resume" />
-        <h2>Swastik_Sharma_Frontend_Developer_Resume.pdf</h2>
+        <h2>DING_DEXUAN_Resume.pdf</h2>
         
         <a
           href={resumePath}
