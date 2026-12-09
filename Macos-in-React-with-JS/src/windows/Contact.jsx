@@ -106,7 +106,7 @@ const Contact = () => {
       </div>
       <div className='p-5 space-y-5'>
         <img
-          src='/images/swastik_2.jpeg'
+          src='/images/dexuan.png'
           alt='Dexuan'
           loading='lazy'
           className={clsx(

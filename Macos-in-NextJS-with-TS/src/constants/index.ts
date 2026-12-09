@@ -962,7 +962,7 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "img",
       position: "top-10 left-5",
-      imageUrl: "/images/swastik_2.jpeg",
+      imageUrl: "/images/dexuan.png",
     },
     {
       id: 2,

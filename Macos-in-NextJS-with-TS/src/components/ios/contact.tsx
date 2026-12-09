@@ -67,7 +67,7 @@ export const ContactApp = () => {
       {/* Profile Header section */}
       <div className="flex flex-col items-center pt-8 pb-4">
         <img
-          src='/images/swastik_2.jpeg'
+          src='/images/dexuan.png'
           alt='Dexuan'
           loading='lazy'
           className='w-28 h-28 object-cover object-top rounded-full shadow-md border-2 border-white'
