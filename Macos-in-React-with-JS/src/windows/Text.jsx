@@ -27,7 +27,7 @@ const Text = () => {
       src={image}
       alt={name}
       loading='lazy'
-      className="w-full max-w-[320px] max-h-[300px] h-auto object-contain rounded-xl mx-auto"
+      className="block w-auto max-w-[300px] max-h-[400px] h-auto object-contain rounded-xl mx-auto"
     />
   </div>
 ) : null}
