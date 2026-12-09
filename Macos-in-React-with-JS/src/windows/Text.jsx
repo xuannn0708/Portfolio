@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { WindowControls } from '#components'
 import WindowWrapper from '#hoc/WindowWrapper'
 import useWindowStore from '#store/window'
@@ -7,6 +7,10 @@ const Text = () => {
   const { windows } = useWindowStore()
   const data = windows.txtfile?.data;
   const [imageExpanded, setImageExpanded] = useState(false)
+  const isOpen = !!windows.txtfile?.isOpen
+  useEffect(() => {
+    if (!isOpen) setImageExpanded(false)
+  }, [isOpen])
   if (!data) return null
 
   const { name, image, subtitle, description } = data
@@ -38,8 +42,8 @@ const Text = () => {
         alt={name}
         loading='lazy'
         className={imageExpanded && isAboutMe
-          ? "block w-auto max-w-[280px] max-h-[360px] h-auto object-contain rounded-xl mx-auto"
-          : "block w-auto max-w-[100px] max-h-[150px] h-auto object-contain rounded-xl mx-auto"
+          ? "block w-auto max-w-[180px] max-h-[270px] h-auto object-contain rounded-xl mx-auto"
+          : "block w-auto max-w-[75px] max-h-[112px] h-auto object-contain rounded-xl mx-auto"
         }
       />
     </button>

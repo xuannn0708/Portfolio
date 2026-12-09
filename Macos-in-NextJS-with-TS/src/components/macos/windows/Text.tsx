@@ -1,11 +1,15 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { WindowControls } from '#components'
 import WindowWrapper from '#hoc/WindowWrapper'
 import useWindowStore from '#store/window'
 
 const Text = () => {
   const data = useWindowStore(state => state.windows.txtfile?.data);
+  const isOpen = useWindowStore(state => !!state.windows.txtfile?.isOpen);
   const [imageExpanded, setImageExpanded] = useState(false)
+  useEffect(() => {
+    if (!isOpen) setImageExpanded(false)
+  }, [isOpen])
   // Hooks must be declared unconditionally at the top level
 
   if (!data) return null
@@ -40,8 +44,8 @@ const Text = () => {
         alt={name}
         loading='lazy'
         className={imageExpanded && isAboutMe
-          ? "block w-auto max-w-[280px] max-h-[360px] h-auto object-contain rounded-xl mx-auto"
-          : "block w-auto max-w-[100px] max-h-[150px] h-auto object-contain rounded-xl mx-auto"
+          ? "block w-auto max-w-[180px] max-h-[270px] h-auto object-contain rounded-xl mx-auto"
+          : "block w-auto max-w-[75px] max-h-[112px] h-auto object-contain rounded-xl mx-auto"
         }
       />
     </button>
