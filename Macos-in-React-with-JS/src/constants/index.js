@@ -459,10 +459,10 @@ const WORK_LOCATION = {
   kind: "folder",
   children: [
 
-    // ▶ Project 1 Kurae
+    // ▶ Project 1 LetsPlay
     {
       id: 5,
-      name: "Kurae",
+      name: "LetsPlay",
       icon: "/images/folder.webp",
       kind: "folder",
       position: "top-10 left-0",
@@ -470,30 +470,29 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "Kurae.txt",
+          name: "LetsPlay.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-50 left-70",
           description: [
-            "Kurae is an AI-powered visual bookmark manager designed to transform your browser bookmarks into a beautiful visual gallery.",
-            "Instead of plain, text-heavy bookmark lists, it allows users to import saved links from Chrome, Safari, or Edge and organize them visually with AI assistance.",
-            "It features semantic search functionality, allowing users to search and discover saved links by meaning and context rather than exact keyword matches.",
-            "Built with modern web technologies, it offers a responsive, high-performance UI with smooth gallery layouts, dark mode aesthetics, and smart categorization."
+            "LetsPlay is a Flutter-based mobile application that connects gamers with gaming companions (Playmates).",
+            "Users can discover gaming services, explore Playmate profiles, book gaming sessions, and communicate with service providers.",
+            "The platform provides three dedicated roles: Customer, Playmate (Service Provider), and Admin, each with different features and responsibilities."
           ],
         },
         {
           id: 2,
-          name: "Kurae.com",
+          name: "LetsPlay.com",
           icon: "/images/safari.webp",
           kind: "file",
           fileType: "url",
-          href: "https://kurae.vercel.app",
+          href: "https://kurae.vercel.apphttps://github.com/xuannn0708/LetsPlay/releases",
           position: "top-5 left-10",
         },
         {
           id: 4,
-          name: "Kurae.png",
+          name: "LetsPlay.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
@@ -502,11 +501,11 @@ const WORK_LOCATION = {
         },
         {
           id: 5,
-          name: "Kurae.github",
+          name: "LetsPlay.github",
           icon: "/images/plain.png",
           kind: "file",
           fileType: "fig",
-          href: "https://github.com/SwastikSharma15/Kurae",
+          href: "https://github.com/xuannn0708/LetsPlay",
           position: "top-15 right-30",
         },
       ],
@@ -515,7 +514,7 @@ const WORK_LOCATION = {
     // ▶ Project 2 PentaGo Online
     {
       id: 6,
-      name: "PentaGo Online",
+      name: "BlueBook",
       icon: "/images/folder.webp",
       kind: "folder",
       position: "top-10 right-5",
@@ -523,31 +522,29 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "PentaGo Online.txt",
+          name: "BlueBook.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-67 right-85",
           description: [
-            "PentaGo Online is a real-time multiplayer strategy game I built using React, TypeScript, and Socket.io.",
-            "The game is based on the Pentago board system, where players not only place pieces but also rotate sections of the board, which makes state management and game logic significantly more complex than traditional grid-based games. I implemented complete game logic including turn handling, quadrant rotation, and win detection.",
-            "One of the key challenges was maintaining real-time synchronization between players. I used Socket.io to handle room-based connections and ensure both players see consistent game states without lag or desync issues.",
-            "On the frontend, I focused on smooth UI interactions and animations using Framer Motion, along with efficient state management using Zustand to handle complex game states cleanly.",
-            "This project helped me gain strong experience in real-time systems, state management, and building interactive, performance-focused applications rather than static interfaces."
+            "BlueBook is a web application for creating and joining study sessions. ",
+            "Users can browse sessions, connect with other participants, message each other, and manage their profiles.",
+            "Administrators can manage users and review feedback."
           ],
         },
         {
           id: 2,
-          name: "PentaGo Online.com",
+          name: "BlueBook.com",
           icon: "/images/safari.webp",
           kind: "file",
           fileType: "url",
-          href: "https://pentagoonline.vercel.app",
+          href: "https://github.com/xuannn0708/Capstone-Project",
           position: "top-25 left-30",
         },
         {
           id: 4,
-          name: "PentaGo Online.png",
+          name: "BlueBook.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
@@ -556,11 +553,11 @@ const WORK_LOCATION = {
         },
         {
           id: 5,
-          name: "PentaGo Online.github",
+          name: "BlueBook.github",
           icon: "/images/plain.png",
           kind: "file",
           fileType: "fig",
-          href: "https://github.com/SwastikSharma15/PentaGo-Online",
+          href: "https://github.com/xuannn0708/Capstone-Project",
           position: "top-10 right-20",
         },
       ],
@@ -569,7 +566,7 @@ const WORK_LOCATION = {
     // ▶ Project 3 Cyberpunk
     {
       id: 8,
-      name: "Cyberpunk",
+      name: "Smart Campus Parcel Collection and Delivery Management System",
       icon: "/images/folder.webp",
       kind: "folder",
       position: "top-45 right-80",
@@ -577,30 +574,30 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "Cyberpunk Edgerunners.txt",
+          name: "Smart Campus Parcel Collection and Delivery Management System.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-60 right-70 ",
           description: [
-            "A cinematic tribute website inspired by Cyberpunk: Edgerunners, built to capture the neon chaos and raw emotion of Night City.",
-            "Instead of a simple fan page, it delivers an immersive experience with animated visuals, dynamic video transitions, and a UI styled straight out of the Cyberpunk universe.",
-            "Think of it like stepping into Lucy and David’s world glitchy, vibrant, and alive with every interaction echoing the feel of the anime.",
-            "It’s built with React, GSAP, and Tailwind CSS, ensuring smooth animations, fast performance, and a visually striking interface across all screen sizes.",
+            "This project is a C++ Smart Campus Parcel Collection and Delivery Management System designed to manage parcels from arrival through collection, delivery, or return.",
+            "It combines five data structures: a FIFO queue and binary search tree for parcel intake and records, a min-heap priority queue for service requests, a circular queue for assigning counters and riders, and a stack for activity history and undoing eligible recent actions.",
+            "The modules work together through one menu-driven program. Users can register, search, sort, update, and remove parcel records; manage service requests; assign campus resources; and review parcel activity. ",
+            "The system saves its records in text files so data can be loaded again after the program restarts.",
           ],
         },
         {
           id: 2,
-          name: "Cyberpunk Edgerunners.com",
+          name: "Smart Campus Parcel Collection and Delivery Management System.com",
           icon: "/images/safari.webp",
           kind: "file",
           fileType: "url",
-          href: "https://lucycyberpunk.vercel.app/",
+          href: "https://github.com/xuannn0708/Smart-Campus-Parcel-Collection-and-Delivery-Management-System",
           position: "top-20 left-20",
         },
         {
           id: 4,
-          name: "Cyberpunk Edgerunners.png",
+          name: "Smart Campus Parcel Collection and Delivery Management System.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
@@ -609,11 +606,11 @@ const WORK_LOCATION = {
         },
         {
           id: 5,
-          name: "Cyberpunk Edgerunners.github",
+          name: "Smart Campus Parcel Collection and Delivery Management System.github",
           icon: "/images/plain.png",
           kind: "file",
           fileType: "fig",
-          href: "https://github.com/SwastikSharma15/CyberPunk",
+          href: "https://github.com/xuannn0708/Smart-Campus-Parcel-Collection-and-Delivery-Management-System",
           position: "top-5 right-10",
         },
       ],
