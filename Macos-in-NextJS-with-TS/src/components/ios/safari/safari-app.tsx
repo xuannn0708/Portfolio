@@ -13,7 +13,7 @@ export function SafariApp() {
           <div className="flex items-center gap-2 bg-gray-100 rounded-lg px-3 py-1.5 justify-center max-w-md mx-auto">
             <Lock className="h-3.5 w-3.5 text-gray-400" />
             <span className="text-xs text-gray-500 font-medium select-none truncate">
-              swastiksharma15.github.io/blogs
+              Dexuan.github.io/blogs
             </span>
           </div>
         </div>
