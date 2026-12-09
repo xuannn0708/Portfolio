@@ -113,7 +113,7 @@ const Contact = () => {
             'object-cover object-center rounded-xl',
             isMaximized ? 'w-40 h-40' : 'w-28 h-28'
           )}
-          style={{ objectPosition: 'center 10%' }}
+          style={{ objectPosition: 'center top' }}
         />
         <h3>
           Let's Connect
