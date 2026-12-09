@@ -702,7 +702,7 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "img",
       position: "top-55 left-5",
-      imageUrl: "/images/swastik.webp",
+      imageUrl: "/images/dexuan.png",
     },
   ],
 };
