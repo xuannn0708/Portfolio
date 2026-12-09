@@ -709,7 +709,7 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "img",
       position: "top-55 left-5",
-      imageUrl: "/images/dexuan.png",
+      imageUrl: "/images/dexuan.png", 
     },
   ],
 };
