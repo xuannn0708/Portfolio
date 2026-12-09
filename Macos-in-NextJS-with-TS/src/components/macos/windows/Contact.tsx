@@ -106,12 +106,12 @@ const Contact = () => {
       </div>
       <div className='p-5 space-y-5'>
         <img
-          src='/images/swastik_2.jpeg'
+          src='/images/dexuan.png'
           alt='Dexuan'
           loading='lazy'
           className={clsx(
-            'object-cover object-top rounded-xl',
-            isMaximized ? 'w-60 h-40' : 'w-30 h-20'
+            'object-cover object-center rounded-xl',
+            isMaximized ? 'w-40 h-40' : 'w-28 h-28'
           )}
         />
         <h3>
