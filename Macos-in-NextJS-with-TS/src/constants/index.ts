@@ -130,15 +130,15 @@ const blogPosts = [
 const techStack = [
   {
     category: "Frontend",
-    items: ["React.js", "JavaScript", "TypeScript", "HTML5", "Vite"],
+    items: ["PHP", "JavaScript", "TypeScript", "HTML"],
   },
   {
     category: "Styling",
-    items: ["Tailwind CSS", "GSAP", "CSS3"],
+    items: ["CSS"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Python", "REST APIs"],
+    items: ["Node.js", "Python"],
   },
   {
     category: "Database",
@@ -146,7 +146,7 @@ const techStack = [
   },
   {
     category: "Dev Tools",
-    items: ["Git", "GitHub", "Axios", "Jest", "Figma"],
+    items: ["Git", "GitHub", "Figma"],
   }
 ];
 
