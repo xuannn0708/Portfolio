@@ -104,14 +104,14 @@ const Contact = () => {
           <Mail size={17} />
         </a>
       </div>
-      <div className='p-5 space-y-5'>
+      <div className='p-4 space-y-4'>
         <img
-          src='/images/dexuan.png'
+          src='/images/dexuan-contact.png'
           alt='Dexuan'
           loading='lazy'
           className={clsx(
             'object-cover object-center rounded-xl',
-            isMaximized ? 'w-50 h-50' : 'w-30 h-30'
+            isMaximized ? 'w-50 h-62' : 'w-30 h-38'
           )}
           style={{ objectPosition: 'center top' }}
         />
