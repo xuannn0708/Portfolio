@@ -20,7 +20,7 @@ export const IosWidget: React.FC = React.memo(() => {
   const [showQr, setShowQr] = useState(false);
   const [copied, setCopied] = useState(false);
 
-  const mobileUrl = "https://swastikmacolio.in";
+  const mobileUrl = "https://xuannn0708.github.io/Portfolio/";
 
   const handleLaunchSimulator = useCallback(
     (e: React.MouseEvent) => {
@@ -122,11 +122,11 @@ export const IosWidget: React.FC = React.memo(() => {
               </div>
 
               <h4 className="text-[13.5px] font-bold text-slate-900 tracking-tight mt-0.5 truncate">
-                Swastik’s iPhone
+                Dexuan’s iPhone
               </h4>
 
               <p className="text-[11px] font-semibold text-blue-600 truncate font-mono">
-                swastikmacolio.in
+                https://xuannn0708.github.io/Portfolio/
               </p>
 
               <p className="text-[10px] text-slate-500 mt-0.5 leading-snug line-clamp-2">

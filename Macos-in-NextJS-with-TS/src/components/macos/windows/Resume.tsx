@@ -25,7 +25,7 @@ const Resume = () => {
 
         <a
           href={resumePath}
-          download="Swastik_Sharma_Resume.pdf"
+          download="DING_DEXUAN_Resume.pdf"
           title="Download Resume"
           onClick={(e) => e.stopPropagation()}
         >

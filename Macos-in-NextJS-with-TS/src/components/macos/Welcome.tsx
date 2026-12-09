@@ -140,7 +140,7 @@ const Welcome = React.memo(() => {
       <section id="welcome" ref={welcomeContainerRef}>
         <p ref={subtitleRef}>
           {renderText(
-            "Hey, I'm Swastik! Welcome to my",
+            "Hey, I'm Dexuan! Welcome to my",
             "text-xl sm:text-3xl font-georama text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] tracking-wide",
             100
           )}
@@ -148,7 +148,7 @@ const Welcome = React.memo(() => {
         <div className="small-screen">
           <p className="text-white">Mobile version is still in progress. For the full experience, use a larger screen or visit the desktop site. </p>
           <br />
-          <a href="https://swastiksharma15.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" className="flex-center text-blue-100">For Mobile Devices visit here</a>
+          <a href="https://github.com/xuannn0708/Portfolio" target="_blank" rel="noopener noreferrer" className="flex-center text-blue-100">For Mobile Devices visit here</a>
         </div>
       </section>
 

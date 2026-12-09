@@ -9,7 +9,7 @@ import clsx from 'clsx'
 
 const Contact = () => {
   const isMaximized = useWindowStore(state => state.windows.contact?.isMaximized);
-  const email = 'swastik15.sharma.work@gmail.com'
+  const email = 'feilongdexuan@gmail.com'
   const [showModal, setShowModal] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
   const [result, setResult] = useState('')
@@ -121,7 +121,7 @@ const Contact = () => {
           Open for work and collaboration. Write me if you need something built.
         </p>
         <p>
-          swastik15.sharma.work@gmail.com
+          feilongdexuan@gmail.com
         </p>
         <ul>
           {socials.map(({id, bg, link, icon, text}) => (

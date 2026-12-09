@@ -17,7 +17,7 @@ const Terminal = () => {
       </div>
       <div className='techstack'>
         <p>
-          <span className='font-bold'>@swastik % </span>
+          <span className='font-bold'>@dexuan % </span>
           show tech stack
         </p>
         <div className='label'>
