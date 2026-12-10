@@ -24,7 +24,7 @@ export function ControlCenter() {
     }, 1000)
 
     return () => clearInterval(timer)
-  }, [])
+  }, []) 
 
   return (
     <AnimatePresence>
