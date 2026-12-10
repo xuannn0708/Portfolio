@@ -5,7 +5,8 @@ A sleek, macOS-inspired portfolio website.
 ## Previews
 
 ### macOS Desktop View
-<img width="1919" height="915" alt="image" src="https://github.com/user-attachments/assets/bd362126-dbc0-4398-8588-bfc5b0bd4b49" />
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/ba886fb7-653d-431d-a05b-330277cebfcd" />
+
 
 
 
