@@ -666,9 +666,9 @@ const ABOUT_LOCATION = {
       subtitle: "Meet the Developer Behind the Code",
       image: "/images/dexuan-contact.png",
       description: [
-        "I’m Dexuan, a frontend developer based in India, focused on building fast, responsive, and visually sharp web interfaces. I work mainly with React, JavaScript, and modern tooling to craft smooth user experiences backed by clean, maintainable code.",
-        "I care about performance, clarity, and UI polish whether it’s reducing load times, solving annoying UX problems, or animating micro-interactions with GSAP. If something feels slow or clunky, I fix it. Simple.",
-        "Outside coding, I work on video editing. It sharpens my eye for pacing, composition, and visual flow skills I carry directly into UI design and motion on the web. Whether it’s timing cuts in a timeline or timing animations in GSAP, the mindset is the same: make every frame feel intentional.",
+        "I'm Dexuan, a Software Engineering student from Malaysia, passionate about building creative, functional, and user-friendly applications. I mainly work with Java, Python, C++, and Flutter, with a growing interest in mobile application development and modern technologies.",
+        "I enjoy turning ideas into practical solutions through clean code, problem-solving, and thoughtful UI design. My experience includes developing applications using Java and Object-Oriented Programming, working with Flutter in VS Code, and integrating Firebase to build mobile app features. I'm always looking to improve my technical skills and explore new technologies.",
+        "Outside coding, I enjoy photography, video editing, and graphic design. I work with tools like Photoshop, Illustrator, and Canva to explore creativity and visual storytelling. I believe good development is not just about writing code, but also about creating experiences that look good, work smoothly, and make life easier for users.",
       ],
     },
     {
