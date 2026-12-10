@@ -475,17 +475,30 @@ body {
     }
 
     .content {
-      @apply flex-1 p-8 bg-white max-w-2xl relative;
+      @apply flex-1 p-6 bg-white max-w-2xl relative;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+      grid-auto-rows: minmax(132px, auto);
+      align-content: start;
+      justify-items: center;
+      gap: 12px;
+      overflow-y: auto;
 
       li {
-        @apply absolute flex items-center flex-col gap-3 cursor-pointer;
+        @apply relative flex items-center flex-col gap-3 cursor-pointer rounded-xl p-3 transition-colors;
+        width: 112px;
+        min-height: 124px;
+
+        &:hover {
+          @apply bg-gray-100;
+        }
 
         img {
-          @apply object-contain object-center size-16 relative group-hover:scale-105;
+          @apply object-contain object-center size-16;
         }
 
         p {
-          @apply text-sm text-center font-medium w-40;
+          @apply text-sm text-center font-medium w-full break-words leading-snug;
         }
       }
     }

@@ -65,7 +65,7 @@ const Finder = () => {
           {activeLocation.children.map((item) => (
             <li
               key={item.id}
-              className={item.position}
+              className="finder-item"
               onClick={(e) => {
                 e.stopPropagation();
                 openItem(item);
