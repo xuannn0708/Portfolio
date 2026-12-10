@@ -2,7 +2,6 @@ import { locations } from "#constants"
 import useLocationStore from "#store/location";
 import useWindowStore from "#store/window";
 import { useGSAP } from "@gsap/react";
-import clsx from "clsx";
 import { Draggable } from "gsap/Draggable";
 import React, { useCallback } from "react";
 
@@ -29,11 +28,11 @@ const Home = React.memo(() => {
   return (
     <section id="home">
 
-      <ul>
+      <ul className="desktop-folders">
         {projects.map((project) => (
           <li 
             key={project.id} 
-            className={clsx("group folder", project.windowPosition)}
+            className="group folder"
             onClick={() => handleOpenProjectFinder(project)}
           >
             <img 
